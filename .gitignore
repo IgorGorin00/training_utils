@@ -1,0 +1,8 @@
+.env
+**/__pycache__
+**/.jukit
+public/input/*
+public/output/*
+*_env/
+catboost_info/
+
